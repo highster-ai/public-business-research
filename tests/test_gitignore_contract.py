@@ -57,7 +57,7 @@ FORBIDDEN = [
 # out; the test fails if a root file is added or removed without updating both.
 REQUIRED_ROOT = sorted([
     '.env.example', '.gitleaks.toml', '.gitignore',
-    'CONTRIBUTING.md', 'Dockerfile.worker', 'LICENSE', 'README.md', 'SECURITY.md',
+    'CITATION.cff', 'CONTRIBUTING.md', 'Dockerfile.worker', 'LICENSE', 'README.md', 'SECURITY.md',
     'acceptance-policy.json', 'example-backup.yaml', 'example.yaml',
     'leadgen', 'leadgen_control_mcp.py', 'model-policy.json', 'orchestrate',
     'profiles.json', 'requirements.lock', 'requirements.txt', 'smoke.yaml',
