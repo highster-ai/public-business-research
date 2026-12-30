@@ -1,5 +1,7 @@
 # Hermes Market Research Agent
 
+Developed and written by **Mohammadamin Ebnetaghi** · [aminet.ai](https://aminet.ai) · [Case study](https://aminet.ai/case-studies/hermes-market-research-agent)
+
 Hermes Market Research Agent is a local-first research pipeline that discovers businesses and turns public web evidence into structured lead records. It separates discovery, reading, resolution, validation, approval, and rendering so that missing or inaccessible data is reported instead of guessed.
 
 Version 0.1 is intentionally bounded to at most 60 businesses per run. It is a research tool, not a messaging or outreach system.
@@ -123,3 +125,13 @@ If you own one of these businesses, or you are a person named in a fixture, and 
 ## Development
 
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and [docs/v0.2-source-provider.md](docs/v0.2-source-provider.md). Licensed under the Apache License, Version 2.0; see [LICENSE](LICENSE).
+
+## Author
+
+This project is developed and written by Mohammadamin Ebnetaghi ([@highster-ai](https://github.com/highster-ai)).
+
+- Website: [aminet.ai](https://aminet.ai)
+- Project page: [aminet.ai/projects/hermes-market-research-agent](https://aminet.ai/projects/hermes-market-research-agent)
+- Case study: [Building a Research Agent That Admits What It Could Not Verify](https://aminet.ai/case-studies/hermes-market-research-agent)
+
+The workers run on [Hermes Agent](https://github.com/NousResearch/hermes-agent), a separate open-source project by Nous Research. It is not part of this repository and stays under its own license.

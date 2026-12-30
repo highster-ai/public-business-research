@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Hermes Market Research Agent"
+abstract: "Local-first research pipeline that discovers businesses and turns public web evidence into structured records with per-field provenance."
+authors:
+  - given-names: "Mohammadamin"
+    family-names: "Ebnetaghi"
+    website: "https://aminet.ai"
+version: 0.1.0
+date-released: 2026-10-11
+license: Apache-2.0
+url: "https://aminet.ai/projects/hermes-market-research-agent"
+repository-code: "https://github.com/highster-ai/public-business-research"
